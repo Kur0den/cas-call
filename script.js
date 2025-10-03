@@ -5,7 +5,7 @@ function convartSeaLevel() {
 }
 
 function updateArmsList() {
-  const armsSelect = document.getElementById("selected-wepons");
+  const armamentSelect = document.getElementById("armaments-list");
   
 }
 
