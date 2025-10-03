@@ -31,47 +31,45 @@
         <label for="endurance">行動可能時間:</label>
         <input type="time" id="endurance" placeholder="1:30" />
       </div>
-      <div id="armament">
-        <div class="secvion3">
-          <label for=armament1-count>数量:</label>
-          <input type="number" id="armament1-count" placeholder="0" min="0" />
-          <label for="armament1">武装1:</label>
-          <input type="text" id="armament1" placeholder="" />
-        </div>
-        <div class="secvion3">
-          <label for=armament2-count>数量:</label>
-          <input type="number" id="armament2-count" placeholder="0" min="0" />
-          <label for="armament2">武装2:</label>
-          <input type="text" id="armament2" placeholder="" />
-        </div>
-        <div class="secvion3">
-          <label for=armament3-count>数量:</label>
-          <input type="number" id="armament3-count" placeholder="0" min="0" />
-          <label for="armament3">武装3:</label>
-          <input type="text" id="armament3" placeholder="" />
-        </div>
-        <div class="secvion3">
-          <label for=armament4-count>数量:</label>
-          <input type="number" id="armament4-count" placeholder="0" min="0" />
-          <label for="armament4">武装4:</label>
-          <input type="text" id="armament4" placeholder="" />
-        </div>
-        <div class="secvion3">
-          <label for=armament5-count>数量:</label>
-          <input type="number" id="armament5-count" placeholder="0" min="0" />
-          <label for="armament5">武装5:</label>
-          <input type="text" id="armament5" placeholder="" />
-        </div>
-        <div class="secvion3">
-          <label for=armament6-count>数量:</label>
-          <input type="number" id="armament6-count" placeholder="0" min="0" />
-          <label for="armament6">武装6:</label>
-          <input type="text" id="armament6" placeholder="" />
-        </div>
-        <div class="section3">
-          <label for="tgp">Targeting Pod:</label>
-          <input type="checkbox" id="tgp" />
-        </div>
+      <div class="secvion3">
+        <label for=armament1-count>数量:</label>
+        <input type="number" id="armament1-count" placeholder="0" min="0" />
+        <label for="armament1">武装1:</label>
+        <input type="text" class="armament" id="armament1" placeholder="" />
+      </div>
+      <div class="secvion3">
+        <label for=armament2-count>数量:</label>
+        <input type="number" id="armament2-count" placeholder="0" min="0" />
+        <label for="armament2">武装2:</label>
+        <input type="text" class="armament" id="armament2" placeholder="" />
+      </div>
+      <div class="secvion3">
+        <label for=armament3-count>数量:</label>
+        <input type="number" id="armament3-count" placeholder="0" min="0" />
+        <label for="armament3">武装3:</label>
+        <input type="text" class="armament" id="armament3" placeholder="" />
+      </div>
+      <div class="secvion3">
+        <label for=armament4-count>数量:</label>
+        <input type="number" id="armament4-count" placeholder="0" min="0" />
+        <label for="armament4">武装4:</label>
+        <input type="text" class="armament" id="armament4" placeholder="" />
+      </div>
+      <div class="secvion3">
+        <label for=armament5-count>数量:</label>
+        <input type="number" id="armament5-count" placeholder="0" min="0" />
+        <label for="armament5">武装5:</label>
+        <input type="text" class="armament" id="armament5" placeholder="" />
+      </div>
+      <div class="secvion3">
+        <label for=armament6-count>数量:</label>
+        <input type="number" id="armament6-count" placeholder="0" min="0" />
+        <label for="armament6">武装6:</label>
+        <input type="text" class="armament" id="armament6" placeholder="" />
+      </div>
+      <div class="section3">
+        <label for="tgp">Targeting Pod:</label>
+        <input type="checkbox" id="tgp" />
       </div>
     </div>
   </div>
@@ -99,9 +97,9 @@
     </div>
     <div class="section3">
       <h3>使用する武装</h3>
-      <select id="armaments-list" multiple size="1">
-        <!-- ここにユーザーが入力した武装を挿入 -->
-        <option value="">▼選択</>
+      <button id="update-armaments">武装一覧を更新</button>
+      <select id="armaments-list">
+        <!-- jsで挿入 -->
       </select>
       <label for="times">個数:</label>
       <input type="number" id="times" placeholder="1" min="1"
@@ -123,7 +121,7 @@
     </div>
     <div class="section3">
       <label for="line4">Line 4(目標の海抜高度):</label>
-      <input id="line4" type="number" placeholder="800" /> m <p>フィート変換: <span id=msl>0</span> feet</p>
+      <input id="line4" type="number" placeholder="800" /> m フィート変換: <span id=msl>0</span> feet
     </div>
     <div class="section3">
       <label for="line5">Line 5(目標の種類):</label>
@@ -167,7 +165,7 @@
         <label for="hedding-error">誤差:</label>
         <input type="number" id="hedding-error" placeholder="10" /> °
     </div>
-
+  </div>
 </body>
 
 </html>
