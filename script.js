@@ -89,7 +89,7 @@ function updateGameplanScript(jtac, plane, armament) {
 }
 
 function insertSeparator(scriptArray) {
-  const separator = "----------------------------------------";
+  const separator = "-----";
   scriptArray.push(separator);
 }
 
