@@ -1,0 +1,11 @@
+.content {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  align-items: stretch;
+  flex-wrap: wrap;
+}
+
+#section0 {
+  /* flex: 1; */
+}
