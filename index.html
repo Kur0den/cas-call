@@ -4,166 +4,182 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <script src="script.js" />
+  <script src="script.js"></script>
+  <link rel="stylesheet" href="style.css" />
   <title>おてがるCAS-CALLメモ</title>
 </head>
 
 <body>
-  <h1>おてがるCAS-CALLメモ</h1>
-  <div class="section1">
-    <h2>Check in</h2>
-    <div class="section2">
-      <h3>Callsign</h3>
-      <div class="section3">
-        <label for="jtac-callsign">JTACコールサイン:</label>
-        <input type="text" id="jtac-callsign" placeholder="Ninja 1" />
-      </div>
-      <div class="section3">
-        <label for="jtac-callsign">航空機コールサイン:</label>
-        <input type="text" id="plane-callsign" placeholder="Scooter 1" />
-      </div>
-    </div>
-    <div class="secvion2">
-      <h3>航空機の情報</h3>
-      <div class="secvion3">
-        <label for="plane-type">機種:</label>
-        <input type="text" id="plane-type" placeholder="F-16C" />
-        <label for="endurance">行動可能時間:</label>
-        <input type="time" id="endurance" placeholder="1:30" />
-      </div>
-      <div class="secvion3">
-        <label for=armament1-count>数量:</label>
-        <input type="number" id="armament1-count" placeholder="0" min="0" />
-        <label for="armament1">武装1:</label>
-        <input type="text" class="armament" id="armament1" placeholder="" />
-      </div>
-      <div class="secvion3">
-        <label for=armament2-count>数量:</label>
-        <input type="number" id="armament2-count" placeholder="0" min="0" />
-        <label for="armament2">武装2:</label>
-        <input type="text" class="armament" id="armament2" placeholder="" />
-      </div>
-      <div class="secvion3">
-        <label for=armament3-count>数量:</label>
-        <input type="number" id="armament3-count" placeholder="0" min="0" />
-        <label for="armament3">武装3:</label>
-        <input type="text" class="armament" id="armament3" placeholder="" />
-      </div>
-      <div class="secvion3">
-        <label for=armament4-count>数量:</label>
-        <input type="number" id="armament4-count" placeholder="0" min="0" />
-        <label for="armament4">武装4:</label>
-        <input type="text" class="armament" id="armament4" placeholder="" />
-      </div>
-      <div class="secvion3">
-        <label for=armament5-count>数量:</label>
-        <input type="number" id="armament5-count" placeholder="0" min="0" />
-        <label for="armament5">武装5:</label>
-        <input type="text" class="armament" id="armament5" placeholder="" />
-      </div>
-      <div class="secvion3">
-        <label for=armament6-count>数量:</label>
-        <input type="number" id="armament6-count" placeholder="0" min="0" />
-        <label for="armament6">武装6:</label>
-        <input type="text" class="armament" id="armament6" placeholder="" />
-      </div>
-      <div class="section3">
-        <label for="tgp">Targeting Pod:</label>
-        <input type="checkbox" id="tgp" />
-      </div>
-    </div>
+  <div class="header">
+    <h1>おてがるCAS-CALLメモ</h1>
   </div>
-  <div class="section1">
-    <h2>Gameplan</h2>
-    <div class="section3">
-      <h3> Type of Control:</h3>
-      <div class="radio-group">
-        <input type="radio" id="type1" name="TOC" value="Type 1" checked />
-        <label for="type1">Type 1</label>
-        <input type="radio" id="type2" name="TOC" value="Type 2" />
-        <label for="type2">Type 2</label>
-        <input type="radio" id="type3" name="TOC" value="Type 3" />
-        <label for="type3">Type 3</label>
+  <div class="content">
+    <div class="section0">
+      <div class="section1">
+        <h2>Check in</h2>
+        <div class="section2">
+          <h3>Callsign</h3>
+          <div class="section3">
+            <label for="jtac-callsign">JTACコールサイン:</label>
+            <input type="text" id="jtac-callsign" placeholder="Ninja 1" />
+          </div>
+          <div class="section3">
+            <label for="jtac-callsign">航空機コールサイン:</label>
+            <input type="text" id="plane-callsign" placeholder="Scooter 1" />
+          </div>
+        </div>
+        <div class="secvion2">
+          <h3>航空機の情報</h3>
+          <div class="secvion3">
+            <label for="plane-type">機種:</label>
+            <input type="text" id="plane-type" placeholder="F-16C" />
+            <label for="endurance">行動可能時間:</label>
+            <input type="time" id="endurance" placeholder="1:30" />
+          </div>
+          <div class="secvion3">
+            <label for=armament1-count>数量:</label>
+            <input type="number" id="armament1-count" placeholder="0" min="0" />
+            <label for="armament1">武装1:</label>
+            <input type="text" class="armament" id="armament1" placeholder="" />
+          </div>
+          <div class="secvion3">
+            <label for=armament2-count>数量:</label>
+            <input type="number" id="armament2-count" placeholder="0" min="0" />
+            <label for="armament2">武装2:</label>
+            <input type="text" class="armament" id="armament2" placeholder="" />
+          </div>
+          <div class="secvion3">
+            <label for=armament3-count>数量:</label>
+            <input type="number" id="armament3-count" placeholder="0" min="0" />
+            <label for="armament3">武装3:</label>
+            <input type="text" class="armament" id="armament3" placeholder="" />
+          </div>
+          <div class="secvion3">
+            <label for=armament4-count>数量:</label>
+            <input type="number" id="armament4-count" placeholder="0" min="0" />
+            <label for="armament4">武装4:</label>
+            <input type="text" class="armament" id="armament4" placeholder="" />
+          </div>
+          <div class="secvion3">
+            <label for=armament5-count>数量:</label>
+            <input type="number" id="armament5-count" placeholder="0" min="0" />
+            <label for="armament5">武装5:</label>
+            <input type="text" class="armament" id="armament5" placeholder="" />
+          </div>
+          <div class="secvion3">
+            <label for=armament6-count>数量:</label>
+            <input type="number" id="armament6-count" placeholder="0" min="0" />
+            <label for="armament6">武装6:</label>
+            <input type="text" class="armament" id="armament6" placeholder="" />
+          </div>
+          <div class="section3">
+            <label for="tgp">Targeting Pod:</label>
+            <input type="checkbox" id="tgp" />
+          </div>
+        </div>
+      </div>
+      <div class="section1">
+        <h2>Gameplan</h2>
+        <div class="section3">
+          <h3> Type of Control:</h3>
+          <div class="radio-group">
+            <input type="radio" id="type1" name="TOC" value="Type 1" checked />
+            <label for="type1">Type 1</label>
+            <input type="radio" id="type2" name="TOC" value="Type 2" />
+            <label for="type2">Type 2</label>
+            <input type="radio" id="type3" name="TOC" value="Type 3" />
+            <label for="type3">Type 3</label>
+          </div>
+        </div>
+        <div class="section3">
+          <h3>Methods of Attack:</h3>
+          <div class="checkbox-group">
+            <input type="radio" id="moa1" name="moa" value="BOT" checked/>
+            <label for="moa1">BOT</label>
+            <input type="radio" id="moa2" name="moa" value="BOC" />
+            <label for="moa2">BOC</label>
+          </div>
+        </div>
+        <div class="section3">
+          <h3>使用する武装</h3>
+          <button id="update-armaments">武装一覧を更新</button>
+          <select id="armaments-list">
+            <!-- jsで挿入 -->
+          </select>
+          <label for="times">個数:</label>
+          <input type="number" id="times" placeholder="1" min="1" />
+        </div>
+      </div>
+      <div class="section1">
+        <h2>9-Line</h2>
+        <div class="section3">
+          <label for="line1">Line 1(IP/BP):</label>
+          <input id="line1" type="text" placeholder="Alpha" />
+        </div>
+        <div class="section3">
+          <label for="line2">Line 2(IPからの方位):</label>
+          <input id="line2" type="number" placeholder="220" />
+        </div>
+        <div class="section3">
+          <label for="line3">Line 3(IPからの距離):</label>
+          <input id="line3" type="number" placeholder="650" /> m
+        </div>
+        <div class="section3">
+          <label for="line4">Line 4(目標の海抜高度):</label>
+          <input id="line4" type="number" placeholder="800" /> m フィート変換: <span id=msl>0</span> feet
+        </div>
+        <div class="section3">
+          <label for="line5">Line 5(目標の種類):</label>
+          <input id="line5" type="text" placeholder="Tank" />
+        </div>
+        <div class="section3">
+          <label for="line6">Line 6(目標のGPS座標):</label>
+          <input id="line6" type="number" placeholder="00000" /> - <input id="line6" type="number" placeholder="00000" />
+        </div>
+        <div class="section3">
+          <label>Line 7(マーキング):</label>
+          <label for="line7-isEnabled">有効</label>
+          <input id="line7-isEnabled" type="checkbox" /><br>
+          <label for="line7-color">Color:</label>
+          <input id="line7-color" type="text" placeholder="Red" />
+          <label for="line7-type">Type:</label>
+          <input id="line7-type" type="text" placeholder="Smoke" />
+        </div>
+        <div class="section3">
+        </div>
+        <div class="section3">
+          <label for="line9">Line 9(攻撃後の航空機の行動):</label>
+          <input id="line9" type="text" placeholder="Remain Overhead" />
+        </div>
+      </div>
+      <div class="section1">
+        <h2>Remarks</h2>
+        <div class="section3">
+          <h3>最終攻撃方位</h3>
+            <label for="final-approach">方位:</label>
+            <input type="number" id="falign-iteinal-approach" placeholder="220" max=360 min=0 />
+            <label for="hedding-error">誤差:</label>
+            <input type="number" id="hedding-error" placeholder="10" /> °
+        </div>
+      </div>
+      <div class="section1">
+        <h2>IP inbound後</h2>
+        <div class="section3">
+          <h3>マーカーからの方位/距離</h3>
+          <label for="line8-hedding">方位:</label>
+          <input id="line8" type="text" placeholder="" />
+          <label for="line8-distance">距離:</label>
+          <input id="line8" type="number" placeholder="" /> m
+        </div>
       </div>
     </div>
-    <div class="section3">
-      <h3>Methods of Attack:</h3>
-      <div class="checkbox-group">
-        <input type="radio" id="moa1" name="moa" value="BOT" checked/>
-        <label for="moa1">BOT</label>
-        <input type="radio" id="moa2" name="moa" value="BOC" />
-        <label for="moa2">BOC</label>
+    <div class="section0">
+      <div class="section1">
+        <h2>原稿</h2>
+        <div class="section3" id="script-textarea">
+          <!-- jsで挿入 -->
+        </div>
       </div>
-    </div>
-    <div class="section3">
-      <h3>使用する武装</h3>
-      <button id="update-armaments">武装一覧を更新</button>
-      <select id="armaments-list">
-        <!-- jsで挿入 -->
-      </select>
-      <label for="times">個数:</label>
-      <input type="number" id="times" placeholder="1" min="1"
-    </div>
-  </div>
-  <div class="section1">
-    <h2>9-Line</h2>
-    <div class="section3">
-      <label for="line1">Line 1(IP/BP):</label>
-      <input id="line1" type="text" placeholder="Alpha" />
-    </div>
-    <div class="section3">
-      <label for="line2">Line 2(IPからの方位):</label>
-      <input id="line2" type="number" placeholder="220" />
-    </div>
-    <div class="section3">
-      <label for="line3">Line 3(IPからの距離):</label>
-      <input id="line3" type="number" placeholder="650" /> m
-    </div>
-    <div class="section3">
-      <label for="line4">Line 4(目標の海抜高度):</label>
-      <input id="line4" type="number" placeholder="800" /> m フィート変換: <span id=msl>0</span> feet
-    </div>
-    <div class="section3">
-      <label for="line5">Line 5(目標の種類):</label>
-      <input id="line5" type="text" placeholder="Tank" />
-    </div>
-    <div class="section3">
-      <label for="line6">Line 6(目標のGPS座標):</label>
-      <input id="line6" type="number" placeholder="00000" /> - <input id="line6" type="number" placeholder="00000" />
-    </div>
-    <div class="section3">
-      <label>Line 7(マーキング):</label>
-      <label for="line7-isEnabled">有効</label>
-      <input id="line7-isEnabled" type="checkbox" /><br>
-      <label for="line7-color">Color:</label>
-      <input id="line7-color" type="text" placeholder="Red" />
-      <label for="line7-type">Type:</label>
-      <input id="line7-type" type="text" placeholder="Smoke" />
-      <label for="line7-hedding">マーカーからの方位</label>
-      <input id="line7-hedding" type="text" placeholder="SW" />
-      <label for="line7-distance">マーカーからの距離:</label>
-      <input id="line7-distance" type="number" placeholder="50" /> m
-    </div>
-    <div class="section3">
-      <label>Line 8(目標から最も近い味方):</label>
-      <label for="line8-hedding">方位:</label>
-      <input id="line8" type="text" placeholder="" />
-      <label for="line8-distance">距離:</label>
-      <input id="line8" type="number" placeholder="" /> m
-    </div>
-    <div class="section3">
-      <label for="line9">Line 9(攻撃後の航空機の行動):</label>
-      <input id="line9" type="text" placeholder="Remain Overhead" />
-    </div>
-  </div>
-  <div class="section1">
-    <h2>Remarks</h2>
-    <div class="section3">
-      <h3>最終攻撃方位</h3>
-        <label for="final-approach">方位:</label>
-        <input type="number" id="final-approach" placeholder="220" max=360 min=0/>
-        <label for="hedding-error">誤差:</label>
-        <input type="number" id="hedding-error" placeholder="10" /> °
     </div>
   </div>
 </body>
