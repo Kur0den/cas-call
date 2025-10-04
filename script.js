@@ -80,18 +80,23 @@ function updateGameplanScript(jtac, plane, armament) {
   scripts.push(`${toc}, ${moa}, ${armamentsTimes} times ${armament}. How copy?`);
   insertSeparator(scripts);
   scripts.push(`Good readback. Advice when ready for 9-line.`)
-  insertSeparator(scripts);
   scripts.forEach (line => {
     gameplanTextArea.innerHTML += line + "<br>";
   })
   gameplanTextArea.innerHTML = "<p>" + gameplanTextArea.innerHTML + "</p>";
-  console.log(scripts);
 }
+
+function update9LineScript(jtac, plane) {
+  
+}
+
 
 function insertSeparator(scriptArray) {
   const separator = "-----";
   scriptArray.push(separator);
 }
+
+
 
 window.onload = (e) => {
   document.getElementById("line4").addEventListener("input", convartSeaLevel);
