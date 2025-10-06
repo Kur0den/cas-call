@@ -35,6 +35,8 @@
             <input type="text" id="plane-type" placeholder="F-16C" />
             <label for="endurance">行動可能時間:</label>
             <input type="time" id="endurance" placeholder="1:30" />
+            <label for="input-time">入力時刻:</label>
+            <input type="time" id="input-time" placeholder="1:30" disabled/>
           </div>
           <div class="secvion3">
             <label for=armament1-count>数量:</label>
@@ -133,19 +135,30 @@
           <input id="line5" type="text" placeholder="Tank" />
         </div>
         <div class="section3">
-          <label for="line6">Line 6(目標のGPS座標):</label>
-          <input id="line6" type="number" placeholder="00000" /> - <input id="line6" type="number" placeholder="00000" />
+          <label for="line6s">Line 6(目標のGPS座標):</label>
+          <form id="line6s">
+            <input id="6-1" type="number" placeholder="00000" /> - <input id="6-2" type="number" placeholder="00000" />
+          </form>
         </div>
         <div class="section3">
-          <label>Line 7(マーキング):</label>
-          <label for="line7-isEnabled">有効</label>
-          <input id="line7-isEnabled" type="checkbox" /><br>
-          <label for="line7-color">Color:</label>
-          <input id="line7-color" type="text" placeholder="Red" />
-          <label for="line7-type">Type:</label>
-          <input id="line7-type" type="text" placeholder="Smoke" />
+          <label for="line7s">Line 7(マーキング):</label>
+          <form id="line7s">
+            <label for="7-isEnabled">有効</label>
+            <input id="7-isEnabled" type="checkbox" /><br>
+            <label for="7-color">Color:</label>
+            <input id="7-color" type="text" placeholder="Red" />
+            <label for="7-type">Type:</label>
+            <input id="7-type" type="text" placeholder="Smoke" />
+          </form>
         </div>
         <div class="section3">
+          <label for="line8s">Line 8(付近の友軍):</label>
+          <form id="line8s">
+            <label for="8-direction">方位:</label>
+            <input id="8-direction" type="number" placeholder="220" />
+            <label for="8-distance">距離:</label>
+            <input id="8-distance" type="number" placeholder="650" /> m
+          </form>
         </div>
         <div class="section3">
           <label for="line9">Line 9(攻撃後の航空機の行動):</label>
@@ -171,6 +184,8 @@
           <label for="line8-distance">距離:</label>
           <input id="line8" type="number" placeholder="" /> m
         </div>
+        <h3>そのほか</h3>
+        <input type
       </div>
     </div>
     <div class="section0">
