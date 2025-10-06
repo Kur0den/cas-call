@@ -1,8 +1,11 @@
 function convartSeaLevel() {
-  const meterToFeetValue = 3.3
   const seaLevelMeters = document.getElementById("line4").value;
-  const seaLevelFeet = Math.floor(seaLevelMeters * meterToFeetValue);
-  document.getElementById("msl").textContent = seaLevelFeet;
+  document.getElementById("msl").textContent = materToFeet(seaLevelMeters);
+}
+
+function materToFeet(mater) {
+  const meterToFeetValue = 3.3
+  return Math.floor(mater * meterToFeetValue);
 }
 
 function updateArmsList() {
@@ -24,20 +27,25 @@ function updateArmsList() {
   });
 }
 
-function updateScript() {
-  // const scriptTextArea = document.getElementById("script-textarea");
 
+function updateScript() {
+  console.log("Update Scripts");
   const planeCallSign = document.getElementById("plane-callsign").value;
   const jtacCallSign = document.getElementById("jtac-callsign").value;
 
   if (!planeCallSign || !jtacCallSign) {
+    console.log("No CallSign");
     return;
   }
 
   const armamentSelectValue = document.getElementById("armaments-list").value;
   if (armamentSelectValue) {
+    console.log("Update Gameplan");
     updateGameplanScript(jtacCallSign, planeCallSign, armamentSelectValue);
   }
+  
+  console.log("Update 9-Line");
+  update9LineScript(jtacCallSign, planeCallSign);
 
 }
 
@@ -87,7 +95,55 @@ function updateGameplanScript(jtac, plane, armament) {
 }
 
 function update9LineScript(jtac, plane) {
+  const nineLineTextArea = document.getElementById("9-line-area");
+  nineLineTextArea.innerHTML = "";
+
+  const line1 = document.getElementById("line1").value;
+  const line2 = document.getElementById("line2").value;
+  const line3 = document.getElementById("line3").value;
+  const line4 = document.getElementById("line4").value;
+  const line5 = document.getElementById("line5").value;
+  const line6 = document.getElementById("line6s")
+  const line6s = new FormData(line6);
+  const line7 = document.getElementById("line7s")
+  const line7s = new FormData(line7);
+  const line8 = document.getElementById("line8s")
+  const line8s = new FormData(line8);
+  const line9 = document.getElementById("line9").value;
+
+  let scripts = [];
   
+  if (!line1) {
+    scripts.push("Line 1 to 3 is N/A,");
+  } else {
+    scripts.push(`IP ${line1},`);
+    scripts.push(`0${line2},`);
+    scripts.push(`0${line3} maters,`);
+    scripts.push(`0${materToFeet(line4)} feet MSL,`);
+    scripts.push(`${line5},`);
+    scripts.push(`${line6s.get("6-1")} - ${line6s.get("6-2")},`);
+    
+    if (line7s.get("7-isEnabled")) {
+      let line7Scripts = "Mark with ";
+      if (line7s.get("7-color")) {
+        line7Scripts += `${line7s.get("7-color")} `;
+      }
+      line7Scripts += `${line7s.get("7-shape")},`;
+    } else {
+      line7Scripts = "No Mark,";
+    }
+    
+    scripts.push(line7Scripts);
+    scripts.push(`0${line8s.get("8-direction")}, ${line8s.get("8-distance")} maters,`);
+    scripts.push(`${line9}.`);
+    scripts.push(`How copy?.`);
+    scripts.forEach (line => {
+      nineLineTextArea.innerHTML += line + "<br>";
+    });
+    console.log(nineLineTextArea.innerHTML);
+    console.log(scripts);
+    nineLineTextArea.innerHTML = "<p>" + nineLineTextArea.innerHTML + "</p>";
+  }
 }
 
 
